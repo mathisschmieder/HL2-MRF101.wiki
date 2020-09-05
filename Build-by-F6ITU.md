@@ -1,0 +1,1 @@
+Marc F6ITU did a revision 0.2 build and has an excellent write-up of the process in his [Wiki](https://wiki.electrolab.fr/Projets:Lab:2020:Ampli_100W). It is in French, but has lots of pictures.
